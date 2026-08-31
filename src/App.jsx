@@ -7,6 +7,7 @@ import {
   CircleDollarSign, Gamepad2, Globe2, Handshake, Mail, MapPin,
   Menu, Target, TrendingUp, Users, X, Zap, Layers3
 } from "lucide-react";
+import { Analytics } from '@vercel/analytics/react';
 
 
 const metrics = [
@@ -250,6 +251,7 @@ export default function InteractiveResume() {
       </main>
 
       <footer className="relative mx-auto flex max-w-7xl flex-col gap-2 border-t border-white/10 px-5 py-8 text-xs text-zinc-600 sm:flex-row sm:justify-between"><span>© 2026 Pratik Mishra</span><span>Revenue Growth · Platforms · Partnerships · Client Success</span></footer>
+      <Analytics />
     </div>
   );
 }
